@@ -1,1 +1,1 @@
-https://github.com/optMD/slozhno-sosredotochitsya-ad
+https://github.com/optMD/slozhno-sosredotochitsya-ad 
